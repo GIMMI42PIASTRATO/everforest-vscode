@@ -1,5 +1,5 @@
-> [!IMPORTANT]  
-> Since vscode is not my daily editor and lack of time, this repo is no longer maintained. Welcome to fork this repo and publish a new extension to marketplace.
+> [!NOTE]
+> This is a personal fork of [sainnhe/everforest-vscode](https://github.com/sainnhe/everforest-vscode), which is archived. All credit for the theme goes to [sainnhe](https://github.com/sainnhe). The colors, syntax rules and options are identical to the original.
 
 ---
 
@@ -141,9 +141,29 @@ The following file types and syntax extensions are basically optimized, but ther
 
 ## Installation
 
-1. Press extensions icon in your editor.
-2. Search for `sainnhe.everforest`.
-3. Select this extension and press `install` button.
+This fork is not published to any marketplace, so build it and install it from the `.vsix` file:
+
+1. Clone the repository and install the dependencies:
+
+   ```bash
+   git clone https://github.com/GIMMI42PIASTRATO/everforest-vscode.git
+   cd everforest-vscode
+   pnpm install --ignore-scripts
+   ```
+
+2. Package the extension:
+
+   ```bash
+   npx vsce package
+   ```
+
+3. Install the generated file:
+
+   ```bash
+   code --install-extension everforest-gimmi42piastrato-1.0.0.vsix
+   ```
+
+If the original `sainnhe.everforest` extension is installed, uninstall it first: both use the same theme names and `everforest.*` settings.
 
 ## Usage
 

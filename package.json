@@ -1,17 +1,20 @@
 {
-  "name": "everforest",
-  "displayName": "Everforest",
+  "name": "everforest-gimmi42piastrato",
+  "displayName": "Everforest (GIMMI42PIASTRATO)",
   "description": "Comfortable & Pleasant Color Scheme for Visual Studio Code",
-  "version": "0.3.0",
-  "publisher": "sainnhe",
+  "version": "1.0.0",
+  "publisher": "gimmi42piastrato",
   "author": "sainnhe (https://github.com/sainnhe)",
-  "homepage": "https://github.com/sainnhe/everforest-vscode",
+  "contributors": [
+    "GIMMI42PIASTRATO (https://github.com/GIMMI42PIASTRATO)"
+  ],
+  "homepage": "https://github.com/GIMMI42PIASTRATO/everforest-vscode",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sainnhe/everforest-vscode.git"
+    "url": "https://github.com/GIMMI42PIASTRATO/everforest-vscode.git"
   },
   "bugs": {
-    "url": "https://github.com/sainnhe/everforest-vscode/issues"
+    "url": "https://github.com/GIMMI42PIASTRATO/everforest-vscode/issues"
   },
   "license": "MIT",
   "keywords": [
