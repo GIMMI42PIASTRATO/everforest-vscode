@@ -10,6 +10,7 @@ import { Configuration } from "../interface";
 import { getWorkbench } from "../workbench";
 import { getSyntax } from "../syntax";
 import { getSemantic } from "../semantic";
+import { getGhosttyTheme } from "../ghostty";
 
 class Utils {
   private async writeFile(path: string, data: unknown) {
@@ -20,10 +21,16 @@ class Utils {
       );
     });
   } // }}}
-  async generate(darkPath: string, lightPath: string, data: any) {
+  async generate(
+    darkPath: string,
+    lightPath: string,
+    ghosttyPath: string,
+    data: any
+  ) {
     // {{{
     this.writeFile(darkPath, data.dark);
     this.writeFile(lightPath, data.light);
+    this.writeFile(ghosttyPath, data.ghostty);
   } // }}}
   getThemeData(configuration: Configuration) {
     // {{{
@@ -44,6 +51,7 @@ class Utils {
         colors: getWorkbench(configuration, "light"),
         tokenColors: getSyntax(configuration, "light"),
       },
+      ghostty: getGhosttyTheme(configuration),
     };
   } // }}}
 }
@@ -67,6 +75,7 @@ const configuration: Configuration = {
 utils.generate(
   join(__dirname, "..", "..", "themes", "everforest-dark.json"),
   join(__dirname, "..", "..", "themes", "everforest-light.json"),
+  join(__dirname, "..", "..", "themes", "everforest-dark-hard-ghostty.json"),
   utils.getThemeData(configuration)
 );
 

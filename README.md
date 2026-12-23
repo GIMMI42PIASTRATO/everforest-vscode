@@ -1,5 +1,5 @@
 > [!NOTE]
-> This is a personal fork of [sainnhe/everforest-vscode](https://github.com/sainnhe/everforest-vscode), which is archived. All credit for the theme goes to [sainnhe](https://github.com/sainnhe). The colors, syntax rules and options are identical to the original.
+> This is a personal fork of [sainnhe/everforest-vscode](https://github.com/sainnhe/everforest-vscode), which is archived. All credit for the theme goes to [sainnhe](https://github.com/sainnhe). The original themes and options are unchanged; this fork only adds the [Everforest Dark Hard (Ghostty)](#everforest-dark-hard-ghostty) theme.
 
 ---
 
@@ -154,7 +154,7 @@ This fork is not published to any marketplace, so build it and install it from t
 3. Install the generated file:
 
    ```bash
-   code --install-extension everforest-gimmi42piastrato-1.0.0.vsix
+   code --install-extension everforest-gimmi42piastrato-1.1.0.vsix
    ```
 
 If the original `sainnhe.everforest` extension is installed, uninstall it first: both use the same theme names and `everforest.*` settings.
@@ -172,6 +172,10 @@ There are some configuration options available in this theme, you can customize 
 1. Click the gear button in the lower left corner.
 2. Click `Settings`.
 3. Select `Everforest` and change the settings.
+
+### Everforest Dark Hard (Ghostty)
+
+This theme matches the `Everforest Dark Hard` theme of [Ghostty](https://ghostty.org): same background, terminal colors, cursor and selection. Its contrast, cursor and selection are fixed, so `everforest.darkContrast`, `everforest.darkCursor` and `everforest.darkSelection` don't affect it. All the other options that apply to the dark theme do.
 
 ## FAQ
 

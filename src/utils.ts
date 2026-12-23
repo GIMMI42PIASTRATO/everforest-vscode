@@ -11,6 +11,7 @@ import { Configuration } from "./interface";
 import { getWorkbench } from "./workbench";
 import { getSyntax } from "./syntax";
 import { getSemantic } from "./semantic";
+import { getGhosttyTheme } from "./ghostty";
 
 export default class Utils {
   detectConfigChanges(
@@ -78,6 +79,7 @@ export default class Utils {
         colors: getWorkbench(configuration, "light"),
         tokenColors: getSyntax(configuration, "light"),
       },
+      ghostty: getGhosttyTheme(configuration),
     };
   } // }}}
   isNewlyInstalled(): boolean {
@@ -109,10 +111,16 @@ export default class Utils {
         }
       });
   } // }}}
-  async generate(darkPath: string, lightPath: string, data: any) {
+  async generate(
+    darkPath: string,
+    lightPath: string,
+    ghosttyPath: string,
+    data: any
+  ) {
     // {{{
     this.writeFile(darkPath, data.dark).then(this.promptToReload);
     this.writeFile(lightPath, data.light);
+    this.writeFile(ghosttyPath, data.ghostty);
   } // }}}
 }
 

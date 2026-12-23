@@ -6,6 +6,7 @@
 
 import { Configuration, Palette } from "../interface";
 import { default as darkForeground } from "./dark/foreground";
+import { default as darkBackgroundGhostty } from "./dark/background/ghostty";
 import { default as darkBackgroundHard } from "./dark/background/hard";
 import { default as darkBackgroundMedium } from "./dark/background/medium";
 import { default as darkBackgroundSoft } from "./dark/background/soft";
@@ -25,6 +26,10 @@ export function getPalette(
     switch (
       configuration.darkContrast // {{{
     ) {
+      case "ghostty": {
+        paletteBackground = darkBackgroundGhostty;
+        break;
+      }
       case "hard": {
         paletteBackground = darkBackgroundHard;
         break;

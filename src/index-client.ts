@@ -17,6 +17,7 @@ export function activate() {
       utils.generate(
         join(__dirname, "..", "themes", "everforest-dark.json"),
         join(__dirname, "..", "themes", "everforest-light.json"),
+        join(__dirname, "..", "themes", "everforest-dark-hard-ghostty.json"),
         utils.getThemeData(utils.getConfiguration())
       );
     });
@@ -30,6 +31,7 @@ export function activate() {
     utils.generate(
       join(__dirname, "..", "themes", "everforest-dark.json"),
       join(__dirname, "..", "themes", "everforest-light.json"),
+      join(__dirname, "..", "themes", "everforest-dark-hard-ghostty.json"),
       utils.getThemeData(utils.getConfiguration())
     );
   }

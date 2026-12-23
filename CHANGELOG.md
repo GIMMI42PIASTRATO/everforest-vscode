@@ -2,6 +2,11 @@
 
 All notable changes to the "everforest" extension will be documented in this file.
 
+## 1.1.0
+
+- Add the `Everforest Dark Hard (Ghostty)` theme, which matches the `Everforest Dark Hard` theme of [Ghostty](https://ghostty.org).
+- No changes to the original themes.
+
 ## 1.0.0
 
 - First release of this personal fork of [sainnhe/everforest-vscode](https://github.com/sainnhe/everforest-vscode), based on 0.3.0.

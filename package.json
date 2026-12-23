@@ -2,7 +2,7 @@
   "name": "everforest-gimmi42piastrato",
   "displayName": "Everforest (GIMMI42PIASTRATO)",
   "description": "Comfortable & Pleasant Color Scheme for Visual Studio Code",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publisher": "gimmi42piastrato",
   "author": "sainnhe (https://github.com/sainnhe)",
   "contributors": [
@@ -54,6 +54,11 @@
         "label": "Everforest Light",
         "uiTheme": "vs",
         "path": "./themes/everforest-light.json"
+      },
+      {
+        "label": "Everforest Dark Hard (Ghostty)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/everforest-dark-hard-ghostty.json"
       }
     ],
     "configuration": {
