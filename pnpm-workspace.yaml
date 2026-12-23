@@ -1,0 +1,5 @@
+# Development dependencies whose install scripts aren't needed to build, lint or
+# package the extension. Without this, pnpm install exits with an error.
+allowBuilds:
+  keytar: false
+  playwright: false

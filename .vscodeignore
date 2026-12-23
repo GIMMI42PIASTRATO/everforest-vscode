@@ -4,6 +4,7 @@
 **/*.ts
 tsconfig.json
 pnpm-lock.yaml
+pnpm-workspace.yaml
 dist/hook
 .github
 images
