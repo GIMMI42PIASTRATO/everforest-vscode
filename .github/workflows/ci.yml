@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        node-version: [16]
+        node-version: [22]
 
     env:
       NODE_ENV: test
@@ -31,11 +31,14 @@ jobs:
       - name: Check out ref
         uses: actions/checkout@v2
 
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v6
+
       - name: Install node modules
-        run: npm ci
+        run: pnpm install --frozen-lockfile --ignore-scripts
 
       - name: Lint
-        run: npm run lint
+        run: pnpm run lint
 
       - name: Package
-        run: npm run package
+        run: pnpm run package

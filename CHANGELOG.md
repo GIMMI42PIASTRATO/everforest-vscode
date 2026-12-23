@@ -7,6 +7,7 @@ All notable changes to the "everforest" extension will be documented in this fil
 - First release of this personal fork of [sainnhe/everforest-vscode](https://github.com/sainnhe/everforest-vscode), based on 0.3.0.
 - Rename the extension to `gimmi42piastrato.everforest-gimmi42piastrato`.
 - Remove the release workflows.
+- Use pnpm instead of npm.
 - No changes to colors, syntax rules or options.
 
 ## 0.3.0

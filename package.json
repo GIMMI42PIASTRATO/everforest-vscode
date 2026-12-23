@@ -190,11 +190,11 @@
     }
   },
   "scripts": {
-    "vscode:prepublish": "npm run compile",
+    "vscode:prepublish": "pnpm run compile",
     "clean": "rimraf dist *.vsix",
     "compile:ts": "tsc",
     "compile:themes": "node dist/hook/generateThemes.js",
-    "compile": "npm run clean && npm run compile:ts && npm run compile:themes",
+    "compile": "pnpm run clean && pnpm run compile:ts && pnpm run compile:themes",
     "package": "vsce package && git checkout -- themes",
     "lint": "eslint . --ext .ts",
     "browser": "vscode-test-web --browserType=chromium --extensionDevelopmentPath=. .",
@@ -204,6 +204,7 @@
     "*.ts": "eslint --fix",
     "*.{js,json,md}": "prettier --write"
   },
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "vscode": "^1.55.0"
   },

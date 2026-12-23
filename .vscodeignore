@@ -3,6 +3,7 @@
 *.vsix
 **/*.ts
 tsconfig.json
+pnpm-lock.yaml
 dist/hook
 .github
 .husky

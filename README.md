@@ -148,7 +148,7 @@ This fork is not published to any marketplace, so build it and install it from t
 2. Package the extension:
 
    ```bash
-   npx vsce package
+   pnpx @vscode/vsce@2.15.0 package
    ```
 
 3. Install the generated file:
