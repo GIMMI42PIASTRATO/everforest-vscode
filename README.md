@@ -162,7 +162,7 @@ If the original `sainnhe.everforest` extension is installed, uninstall it first:
 3. Install the generated file:
 
    ```bash
-   code --install-extension everforest-gimmi42piastrato-1.1.0.vsix
+   code --install-extension everforest-gimmi42piastrato-<version>.vsix
    ```
 
 ## Usage
