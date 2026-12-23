@@ -8,40 +8,50 @@
 </h1>
 
 <h2 align="center">
+𝐃𝐚𝐫𝐤 𝐇𝐚𝐫𝐝 (𝐆𝐡𝐨𝐬𝐭𝐭𝐲)
+</h2>
+
+![dark-hard-ghostty](images/dark-hard-ghostty.png)
+
+<h2 align="center">
 𝐃𝐚𝐫𝐤 𝐇𝐚𝐫𝐝 𝐅𝐥𝐚𝐭
 </h2>
 
-![dark-hard-flat](https://gitlab.com/sainnhe/img/-/raw/master/ef-vsc-dark-hard-flat.png)
+![dark-hard-flat](images/dark-hard-flat.png)
 
 <h2 align="center">
 𝐃𝐚𝐫𝐤 𝐌𝐞𝐝𝐢𝐮𝐦 𝐌𝐚𝐭𝐞𝐫𝐢𝐚𝐥
 </h2>
 
-![dark-medium-material](https://gitlab.com/sainnhe/img/-/raw/master/ef-vsc-dark-medium-material.png)
+![dark-medium-material](images/dark-medium-material.png)
 
 <h2 align="center">
 𝐃𝐚𝐫𝐤 𝐒𝐨𝐟𝐭 𝐇𝐢𝐠𝐡 𝐂𝐨𝐧𝐭𝐫𝐚𝐬𝐭
 </h2>
 
-![dark-soft-high-contrast](https://gitlab.com/sainnhe/img/-/raw/master/ef-vsc-dark-soft-high-contrast.png)
+![dark-soft-high-contrast](images/dark-soft-high-contrast.png)
 
 <h2 align="center">
 𝐋𝐢𝐠𝐡𝐭 𝐇𝐚𝐫𝐝 𝐅𝐥𝐚𝐭
 </h2>
 
-![light-hard-flat](https://gitlab.com/sainnhe/img/-/raw/master/ef-vsc-light-hard-flat.png)
+![light-hard-flat](images/light-hard-flat.png)
 
 <h2 align="center">
 𝐋𝐢𝐠𝐡𝐭 𝐌𝐞𝐝𝐢𝐮𝐦 𝐌𝐚𝐭𝐞𝐫𝐢𝐚𝐥
 </h2>
 
-![light-medium-material](https://gitlab.com/sainnhe/img/-/raw/master/ef-vsc-light-medium-material.png)
+![light-medium-material](images/light-medium-material.png)
 
 <h2 align="center">
 𝐋𝐢𝐠𝐡𝐭 𝐒𝐨𝐟𝐭 𝐇𝐢𝐠𝐡 𝐂𝐨𝐧𝐭𝐫𝐚𝐬𝐭
 </h2>
 
-![light-soft-high-contrast](https://gitlab.com/sainnhe/img/-/raw/master/ef-vsc-light-soft-high-contrast.png)
+![light-soft-high-contrast](images/light-soft-high-contrast.png)
+
+<p align="center">
+    The code in the screenshots is <a href="https://github.com/antirez/kilo">kilo</a> by antirez.
+</p>
 
 <p align="center">
     <a href="https://github.com/GIMMI42PIASTRATO/everforest-vscode" alt="Repository">
@@ -69,7 +79,7 @@ This color scheme is a port of [Everforest](https://github.com/sainnhe/everfores
 
 The following file types and syntax extensions are basically optimized, but there might be some bugs and mistakes, feedback is welcome :)
 
-- **Assembly:** [MASM](https://marketplace.visualstudio.com/items?itemName=bltg-team.masm)
+- **Assembly:** [MASM](https://marketplace.visualstudio.com/items?itemName=blindtiger.masm)
 - **C#:** builtin
 - **C++:** buildin, [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools), [Better C++ Syntax](https://marketplace.visualstudio.com/items?itemName=jeff-hykin.better-cpp-syntax)
 - **C:** builtin, [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
@@ -90,7 +100,7 @@ The following file types and syntax extensions are basically optimized, but ther
 - **Go:** builtin
 - **GraphQL:** [GraphQL](https://marketplace.visualstudio.com/items?itemName=Prisma.vscode-graphql), [GraphQL for VSCode](https://marketplace.visualstudio.com/items?itemName=kumar-harsh.graphql-for-vscode)
 - **Groovy:** builtin
-- **Haskell:** [Haskell Syntax Highlighting](https://marketplace.visualstudio.com/items?itemName=justusadam.language-haskell)
+- **Haskell:** [Haskell Syntax Highlighting](https://marketplace.visualstudio.com/items?itemName=haskell.language-haskell)
 - **Html:** builtin
 - **Java:** builtin
 - **JavaScript:** builtin ([~~Babel JavaScript~~](https://marketplace.visualstudio.com/items?itemName=mgmcdermott.vscode-language-babel) not recommend [#6](https://github.com/sainnhe/gruvbox-material-vscode/issues/6))
@@ -189,7 +199,7 @@ This theme matches the `Everforest Dark Hard` theme of [Ghostty](https://ghostty
 
 **A:** The `italicKeywords` is designed to use with fonts that support cursive italic styles. To enable this feature:
 
-1. Install a font that supports cursive italic styles, for example: https://aka.sainnhe.dev/fonts
+1. Install a font that supports cursive italic styles, for example [Victor Mono](https://rubjo.github.io/victor-mono/).
 2. Set the `everforest.italicKeywords` option to `true` in user settings.
 3. (optional) Set the `everforest.italicComments` option to `false` in user settings.
 
@@ -205,7 +215,16 @@ See this [wiki page](https://github.com/sainnhe/everforest/wiki).
 
 ## Contributing
 
-See [CONTRIBUTING.md](https://github.com/sainnhe/gruvbox-material-vscode/blob/master/CONTRIBUTING.md).
+Open an [issue](https://github.com/GIMMI42PIASTRATO/everforest-vscode/issues) or a pull request. To work on the code:
+
+1. Clone the repository and install the dependencies, as in [Build from source](#build-from-source).
+2. Turn on the git hooks, which regenerate the themes and format the code on every commit:
+
+   ```bash
+   pnpm run prepare
+   ```
+
+3. Edit the TypeScript files in `src`, not the JSON files in `themes`: those are generated.
 
 ## Inspirations
 
@@ -216,4 +235,4 @@ See [CONTRIBUTING.md](https://github.com/sainnhe/gruvbox-material-vscode/blob/ma
 
 ## License
 
-[MIT License](https://github.com/sainnhe/everforest-vscode/blob/master/LICENSE)
+[MIT License](LICENSE)

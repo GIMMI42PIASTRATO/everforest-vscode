@@ -6,6 +6,7 @@ tsconfig.json
 pnpm-lock.yaml
 dist/hook
 .github
+images
 .husky
 .eslintrc.js
 .eslintignore
