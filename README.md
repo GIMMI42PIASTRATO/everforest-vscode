@@ -135,7 +135,15 @@ The following file types and syntax extensions are basically optimized, but ther
 
 ## Installation
 
-This fork is not published to any marketplace, so build it and install it from the `.vsix` file:
+This fork is not published to any marketplace, so install it from the `.vsix` file:
+
+1. Download the `.vsix` file from the [latest release](https://github.com/GIMMI42PIASTRATO/everforest-vscode/releases/latest).
+2. In VS Code, open the Command Palette and run `Extensions: Install from VSIX...`.
+3. Select the downloaded file.
+
+If the original `sainnhe.everforest` extension is installed, uninstall it first: both use the same theme names and `everforest.*` settings.
+
+### Build from source
 
 1. Clone the repository and install the dependencies:
 
@@ -156,8 +164,6 @@ This fork is not published to any marketplace, so build it and install it from t
    ```bash
    code --install-extension everforest-gimmi42piastrato-1.1.0.vsix
    ```
-
-If the original `sainnhe.everforest` extension is installed, uninstall it first: both use the same theme names and `everforest.*` settings.
 
 ## Usage
 
