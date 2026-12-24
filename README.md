@@ -211,7 +211,7 @@ See this [wiki page](https://github.com/sainnhe/everforest/wiki).
 
 - [Gruvbox Material](https://github.com/sainnhe/gruvbox-material-vscode)
 - [Edge](https://github.com/sainnhe/edge-vscode)
-- [Sonokai](https://github.com/sainnhe/sonokai-vscode)
+- [Sonokai](https://github.com/GIMMI42PIASTRATO/sonokai-vscode)
 
 ## Contributing
 
